@@ -1,0 +1,20 @@
+Jane Alexandra Doe
+
+Email: jane.doe@email.com
+LinkedIn: linkedin.com/in/jane-doe
+
+Skills
+Python, SQL, Machine Learning, React, AWS
+
+Work Experience
+Software Engineer at Acme Corp — Jan 2021 - Present
+- Built customer dashboards using React and D3
+- Implemented ETL pipelines with Python and SQL
+
+Data Analyst - Beta Inc - 2019 - Dec 2020
+- Analyzed KPIs and created reporting
+- Worked with stakeholders to define requirements
+
+Education
+B.Sc. Computer Science, University of Somewhere, 2016
+M.S. Data Science, Tech Institute, 2018
